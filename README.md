@@ -16,6 +16,6 @@ A semantic visual search engine that lets users discover anime using *natural la
 - *Gradio* for the web UI
 
 ## Quick Start (Google Colab)
-1. Open Untitled0.ipynb in Google Colab.
+1. Open Anime_poster_search.ipynb in Google Colab.
 2. Upload Anime_Posters.zip to the Colab runtime and unzip it.
 3. Run all cells to launch the interactive Gradio web interface.
